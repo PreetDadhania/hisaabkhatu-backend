@@ -1,0 +1,41 @@
+# ── Environment files — NEVER push these ──
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+*.env
+
+# ── Dependencies ──
+node_modules/
+
+# ── Logs ──
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Runtime data ──
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ── Editor folders ──
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ── OS files ──
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# ── Optional: coverage reports ──
+coverage/
